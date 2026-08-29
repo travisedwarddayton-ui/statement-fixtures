@@ -1,0 +1,211 @@
+{
+  "period": "2025-09",
+  "year": 2025,
+  "month": 9,
+  "period_start": "2025-09-01",
+  "period_end": "2025-09-30",
+  "starting_balance_cents": 729929,
+  "income_cents": 4943366,
+  "expenses_cents": -4867465,
+  "ending_balance_cents": 805830,
+  "transactions": [
+    {
+      "date": "2025-09-01",
+      "description": "CLOUDHOST.IO",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -4604
+    },
+    {
+      "date": "2025-09-01",
+      "description": "OFFICE SUPPLY CO",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -4117
+    },
+    {
+      "date": "2025-09-02",
+      "description": "Office Lease - Suite 210",
+      "channel": "",
+      "direction": "Withdrawal",
+      "amount_cents": -304000
+    },
+    {
+      "date": "2025-09-03",
+      "description": "MERIDIAN HEALTH PAYROLL",
+      "channel": "External",
+      "direction": "Deposit",
+      "amount_cents": 1062455
+    },
+    {
+      "date": "2025-09-03",
+      "description": "DATAPIPE SAAS",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -3628
+    },
+    {
+      "date": "2025-09-06",
+      "description": "BRIGHTLEAF CONSULTING ACH",
+      "channel": "External",
+      "direction": "Deposit",
+      "amount_cents": 113590
+    },
+    {
+      "date": "2025-09-06",
+      "description": "Insurance Premium - Commercial",
+      "channel": "",
+      "direction": "Withdrawal",
+      "amount_cents": -32900
+    },
+    {
+      "date": "2025-09-07",
+      "description": "SEATGRID ANALYTICS",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -21527
+    },
+    {
+      "date": "2025-09-07",
+      "description": "MAILROOM PRO",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -8318
+    },
+    {
+      "date": "2025-09-07",
+      "description": "TICKETLINE SUPPORT",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -6661
+    },
+    {
+      "date": "2025-09-08",
+      "description": "CLOUDHOST.IO",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -6289
+    },
+    {
+      "date": "2025-09-12",
+      "description": "SEATGRID ANALYTICS",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -6682
+    },
+    {
+      "date": "2025-09-14",
+      "description": "DEVTOOLS MONTHLY",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -5452
+    },
+    {
+      "date": "2025-09-15",
+      "description": "ACME ANALYTICS INV 48005",
+      "channel": "External",
+      "direction": "Deposit",
+      "amount_cents": 993744
+    },
+    {
+      "date": "2025-09-16",
+      "description": "Contractor Payout M. Delacroix",
+      "channel": "",
+      "direction": "Withdrawal",
+      "amount_cents": -297500
+    },
+    {
+      "date": "2025-09-16",
+      "description": "PARKING GARAGE B",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -5472
+    },
+    {
+      "date": "2025-09-17",
+      "description": "SEATGRID ANALYTICS",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -14985
+    },
+    {
+      "date": "2025-09-17",
+      "description": "TICKETLINE SUPPORT",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -11928
+    },
+    {
+      "date": "2025-09-17",
+      "description": "FUEL STOP 442",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -10978
+    },
+    {
+      "date": "2025-09-18",
+      "description": "Quarterly Tax Remittance",
+      "channel": "",
+      "direction": "Withdrawal",
+      "amount_cents": -189000
+    },
+    {
+      "date": "2025-09-21",
+      "description": "MERIDIAN HEALTH PAYROLL",
+      "channel": "External",
+      "direction": "Deposit",
+      "amount_cents": 1062455
+    },
+    {
+      "date": "2025-09-21",
+      "description": "ACME ANALYTICS INV 50893",
+      "channel": "External",
+      "direction": "Deposit",
+      "amount_cents": 746926
+    },
+    {
+      "date": "2025-09-22",
+      "description": "DATAPIPE SAAS",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -16561
+    },
+    {
+      "date": "2025-09-24",
+      "description": "Contractor Payout J. Vance",
+      "channel": "",
+      "direction": "Withdrawal",
+      "amount_cents": -211000
+    },
+    {
+      "date": "2025-09-24",
+      "description": "TICKETLINE SUPPORT",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -5189
+    },
+    {
+      "date": "2025-09-25",
+      "description": "BRIGHTLEAF CONSULTING ACH",
+      "channel": "External",
+      "direction": "Deposit",
+      "amount_cents": 964196
+    },
+    {
+      "date": "2025-09-30",
+      "description": "FUEL STOP 442",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -10524
+    },
+    {
+      "date": "2025-09-30",
+      "description": "Transfer to Operating Reserve",
+      "channel": "",
+      "direction": "Withdrawal",
+      "amount_cents": -3690150
+    }
+  ],
+  "pages": 2,
+  "pdf": "2025-09.pdf"
+}

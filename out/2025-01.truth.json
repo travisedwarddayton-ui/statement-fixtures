@@ -1,0 +1,225 @@
+{
+  "period": "2025-01",
+  "year": 2025,
+  "month": 1,
+  "period_start": "2025-01-01",
+  "period_end": "2025-01-31",
+  "starting_balance_cents": 482015,
+  "income_cents": 3890281,
+  "expenses_cents": -3685496,
+  "ending_balance_cents": 686800,
+  "transactions": [
+    {
+      "date": "2025-01-02",
+      "description": "Office Lease - Suite 210",
+      "channel": "",
+      "direction": "Withdrawal",
+      "amount_cents": -304000
+    },
+    {
+      "date": "2025-01-03",
+      "description": "MERIDIAN HEALTH PAYROLL",
+      "channel": "External",
+      "direction": "Deposit",
+      "amount_cents": 636242
+    },
+    {
+      "date": "2025-01-03",
+      "description": "TICKETLINE SUPPORT",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -3876
+    },
+    {
+      "date": "2025-01-03",
+      "description": "DATAPIPE SAAS",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -3628
+    },
+    {
+      "date": "2025-01-03",
+      "description": "COFFEE BAR 7TH ST",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -883
+    },
+    {
+      "date": "2025-01-04",
+      "description": "OFFICE SUPPLY CO",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -20857
+    },
+    {
+      "date": "2025-01-04",
+      "description": "MAILROOM PRO",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -5987
+    },
+    {
+      "date": "2025-01-06",
+      "description": "Insurance Premium - Commercial",
+      "channel": "",
+      "direction": "Withdrawal",
+      "amount_cents": -32900
+    },
+    {
+      "date": "2025-01-07",
+      "description": "SEATGRID ANALYTICS",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -21527
+    },
+    {
+      "date": "2025-01-07",
+      "description": "COFFEE BAR 7TH ST",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -2433
+    },
+    {
+      "date": "2025-01-08",
+      "description": "Harbor Point LLC 16499 Payment",
+      "channel": "External",
+      "direction": "Deposit",
+      "amount_cents": 773870
+    },
+    {
+      "date": "2025-01-08",
+      "description": "CLOUDHOST.IO",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -6289
+    },
+    {
+      "date": "2025-01-12",
+      "description": "Contractor Payout J. Vance",
+      "channel": "",
+      "direction": "Withdrawal",
+      "amount_cents": -268000
+    },
+    {
+      "date": "2025-01-12",
+      "description": "DEVTOOLS MONTHLY",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -4355
+    },
+    {
+      "date": "2025-01-14",
+      "description": "DEVTOOLS MONTHLY",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -5452
+    },
+    {
+      "date": "2025-01-15",
+      "description": "TICKETLINE SUPPORT",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -7617
+    },
+    {
+      "date": "2025-01-15",
+      "description": "MAILROOM PRO",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -6296
+    },
+    {
+      "date": "2025-01-16",
+      "description": "PRINTWORKS 118",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -7827
+    },
+    {
+      "date": "2025-01-18",
+      "description": "PARKING GARAGE B",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -4502
+    },
+    {
+      "date": "2025-01-19",
+      "description": "NORTHWIND LOGISTICS ACH CREDIT",
+      "channel": "External",
+      "direction": "Deposit",
+      "amount_cents": 1122461
+    },
+    {
+      "date": "2025-01-19",
+      "description": "DATAPIPE SAAS",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -12508
+    },
+    {
+      "date": "2025-01-19",
+      "description": "DATAPIPE SAAS",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -12238
+    },
+    {
+      "date": "2025-01-21",
+      "description": "MERIDIAN HEALTH PAYROLL",
+      "channel": "External",
+      "direction": "Deposit",
+      "amount_cents": 636242
+    },
+    {
+      "date": "2025-01-21",
+      "description": "Contractor Payout M. Delacroix",
+      "channel": "",
+      "direction": "Withdrawal",
+      "amount_cents": -193500
+    },
+    {
+      "date": "2025-01-21",
+      "description": "COFFEE BAR 7TH ST",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -1169
+    },
+    {
+      "date": "2025-01-25",
+      "description": "TICKETLINE SUPPORT",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -6899
+    },
+    {
+      "date": "2025-01-26",
+      "description": "FUEL STOP 442",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -6145
+    },
+    {
+      "date": "2025-01-27",
+      "description": "PRINTWORKS 118",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -13373
+    },
+    {
+      "date": "2025-01-28",
+      "description": "NORTHWIND LOGISTICS ACH CREDIT",
+      "channel": "External",
+      "direction": "Deposit",
+      "amount_cents": 721466
+    },
+    {
+      "date": "2025-01-28",
+      "description": "Transfer to Operating Reserve",
+      "channel": "",
+      "direction": "Withdrawal",
+      "amount_cents": -2733235
+    }
+  ],
+  "pages": 2,
+  "pdf": "2025-01.pdf"
+}

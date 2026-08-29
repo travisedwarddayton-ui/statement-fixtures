@@ -1,0 +1,204 @@
+{
+  "period": "2025-10",
+  "year": 2025,
+  "month": 10,
+  "period_start": "2025-10-01",
+  "period_end": "2025-10-31",
+  "starting_balance_cents": 805830,
+  "income_cents": 3903328,
+  "expenses_cents": -4150721,
+  "ending_balance_cents": 558437,
+  "transactions": [
+    {
+      "date": "2025-10-02",
+      "description": "Cedar Grove Media INV 48411",
+      "channel": "External",
+      "direction": "Deposit",
+      "amount_cents": 658594
+    },
+    {
+      "date": "2025-10-02",
+      "description": "Office Lease - Suite 210",
+      "channel": "",
+      "direction": "Withdrawal",
+      "amount_cents": -304000
+    },
+    {
+      "date": "2025-10-02",
+      "description": "FUEL STOP 442",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -8271
+    },
+    {
+      "date": "2025-10-03",
+      "description": "MERIDIAN HEALTH PAYROLL",
+      "channel": "External",
+      "direction": "Deposit",
+      "amount_cents": 662764
+    },
+    {
+      "date": "2025-10-03",
+      "description": "FUEL STOP 442",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -5743
+    },
+    {
+      "date": "2025-10-03",
+      "description": "DATAPIPE SAAS",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -3628
+    },
+    {
+      "date": "2025-10-06",
+      "description": "Harbor Point LLC 34294 Payment",
+      "channel": "External",
+      "direction": "Deposit",
+      "amount_cents": 842493
+    },
+    {
+      "date": "2025-10-06",
+      "description": "Insurance Premium - Commercial",
+      "channel": "",
+      "direction": "Withdrawal",
+      "amount_cents": -32900
+    },
+    {
+      "date": "2025-10-07",
+      "description": "SEATGRID ANALYTICS",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -21527
+    },
+    {
+      "date": "2025-10-08",
+      "description": "BRIGHTLEAF CONSULTING ACH",
+      "channel": "External",
+      "direction": "Deposit",
+      "amount_cents": 1076713
+    },
+    {
+      "date": "2025-10-08",
+      "description": "Contractor Payout M. Delacroix",
+      "channel": "",
+      "direction": "Withdrawal",
+      "amount_cents": -254500
+    },
+    {
+      "date": "2025-10-08",
+      "description": "CLOUDHOST.IO",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -6289
+    },
+    {
+      "date": "2025-10-09",
+      "description": "DATAPIPE SAAS",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -5341
+    },
+    {
+      "date": "2025-10-10",
+      "description": "PAPERTRAIL.APP",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -3479
+    },
+    {
+      "date": "2025-10-11",
+      "description": "CLOUDHOST.IO",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -16505
+    },
+    {
+      "date": "2025-10-12",
+      "description": "FUEL STOP 442",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -6197
+    },
+    {
+      "date": "2025-10-13",
+      "description": "OFFICE SUPPLY CO",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -21028
+    },
+    {
+      "date": "2025-10-13",
+      "description": "CLOUDHOST.IO",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -4737
+    },
+    {
+      "date": "2025-10-14",
+      "description": "DEVTOOLS MONTHLY",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -5452
+    },
+    {
+      "date": "2025-10-16",
+      "description": "Contractor Payout J. Vance",
+      "channel": "",
+      "direction": "Withdrawal",
+      "amount_cents": -348000
+    },
+    {
+      "date": "2025-10-16",
+      "description": "DATAPIPE SAAS",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -11539
+    },
+    {
+      "date": "2025-10-17",
+      "description": "FUEL STOP 442",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -3281
+    },
+    {
+      "date": "2025-10-18",
+      "description": "MAILROOM PRO",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -4150
+    },
+    {
+      "date": "2025-10-21",
+      "description": "MERIDIAN HEALTH PAYROLL",
+      "channel": "External",
+      "direction": "Deposit",
+      "amount_cents": 662764
+    },
+    {
+      "date": "2025-10-21",
+      "description": "PRINTWORKS 118",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -5492
+    },
+    {
+      "date": "2025-10-29",
+      "description": "PARKING GARAGE B",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -5887
+    },
+    {
+      "date": "2025-10-29",
+      "description": "Transfer to Operating Reserve",
+      "channel": "",
+      "direction": "Withdrawal",
+      "amount_cents": -3072775
+    }
+  ],
+  "pages": 2,
+  "pdf": "2025-10.pdf"
+}

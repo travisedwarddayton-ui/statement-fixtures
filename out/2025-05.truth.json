@@ -1,0 +1,218 @@
+{
+  "period": "2025-05",
+  "year": 2025,
+  "month": 5,
+  "period_start": "2025-05-01",
+  "period_end": "2025-05-31",
+  "starting_balance_cents": 234450,
+  "income_cents": 3214239,
+  "expenses_cents": -3077396,
+  "ending_balance_cents": 371293,
+  "transactions": [
+    {
+      "date": "2025-05-01",
+      "description": "OFFICE SUPPLY CO",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -6752
+    },
+    {
+      "date": "2025-05-03",
+      "description": "MERIDIAN HEALTH PAYROLL",
+      "channel": "External",
+      "direction": "Deposit",
+      "amount_cents": 558026
+    },
+    {
+      "date": "2025-05-03",
+      "description": "Office Lease - Suite 210",
+      "channel": "",
+      "direction": "Withdrawal",
+      "amount_cents": -304000
+    },
+    {
+      "date": "2025-05-03",
+      "description": "DATAPIPE SAAS",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -3628
+    },
+    {
+      "date": "2025-05-04",
+      "description": "PARKING GARAGE B",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -5313
+    },
+    {
+      "date": "2025-05-05",
+      "description": "MAILROOM PRO",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -5994
+    },
+    {
+      "date": "2025-05-05",
+      "description": "PARKING GARAGE B",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -5881
+    },
+    {
+      "date": "2025-05-05",
+      "description": "PRINTWORKS 118",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -2550
+    },
+    {
+      "date": "2025-05-06",
+      "description": "Insurance Premium - Commercial",
+      "channel": "",
+      "direction": "Withdrawal",
+      "amount_cents": -32900
+    },
+    {
+      "date": "2025-05-06",
+      "description": "TICKETLINE SUPPORT",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -5685
+    },
+    {
+      "date": "2025-05-07",
+      "description": "SEATGRID ANALYTICS",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -21527
+    },
+    {
+      "date": "2025-05-08",
+      "description": "CLOUDHOST.IO",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -6289
+    },
+    {
+      "date": "2025-05-11",
+      "description": "PARKING GARAGE B",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -1710
+    },
+    {
+      "date": "2025-05-13",
+      "description": "TICKETLINE SUPPORT",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -10488
+    },
+    {
+      "date": "2025-05-14",
+      "description": "DEVTOOLS MONTHLY",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -5452
+    },
+    {
+      "date": "2025-05-20",
+      "description": "Contractor Payout J. Vance",
+      "channel": "",
+      "direction": "Withdrawal",
+      "amount_cents": -222000
+    },
+    {
+      "date": "2025-05-21",
+      "description": "MERIDIAN HEALTH PAYROLL",
+      "channel": "External",
+      "direction": "Deposit",
+      "amount_cents": 558026
+    },
+    {
+      "date": "2025-05-22",
+      "description": "DEVTOOLS MONTHLY",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -9579
+    },
+    {
+      "date": "2025-05-23",
+      "description": "Contractor Payout M. Delacroix",
+      "channel": "",
+      "direction": "Withdrawal",
+      "amount_cents": -211000
+    },
+    {
+      "date": "2025-05-24",
+      "description": "SEATGRID ANALYTICS",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -7682
+    },
+    {
+      "date": "2025-05-26",
+      "description": "Cedar Grove Media INV 55089",
+      "channel": "External",
+      "direction": "Deposit",
+      "amount_cents": 431873
+    },
+    {
+      "date": "2025-05-26",
+      "description": "CLOUDHOST.IO",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -27801
+    },
+    {
+      "date": "2025-05-27",
+      "description": "Cedar Grove Media INV 21112",
+      "channel": "External",
+      "direction": "Deposit",
+      "amount_cents": 815786
+    },
+    {
+      "date": "2025-05-28",
+      "description": "SEATGRID ANALYTICS",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -11283
+    },
+    {
+      "date": "2025-05-29",
+      "description": "COFFEE BAR 7TH ST",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -2306
+    },
+    {
+      "date": "2025-05-30",
+      "description": "NORTHWIND LOGISTICS ACH CREDIT",
+      "channel": "External",
+      "direction": "Deposit",
+      "amount_cents": 321177
+    },
+    {
+      "date": "2025-05-30",
+      "description": "Cedar Grove Media INV 25716",
+      "channel": "External",
+      "direction": "Deposit",
+      "amount_cents": 529351
+    },
+    {
+      "date": "2025-05-30",
+      "description": "TICKETLINE SUPPORT",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -5181
+    },
+    {
+      "date": "2025-05-31",
+      "description": "Transfer to Operating Reserve",
+      "channel": "",
+      "direction": "Withdrawal",
+      "amount_cents": -2162395
+    }
+  ],
+  "pages": 2,
+  "pdf": "2025-05.pdf"
+}

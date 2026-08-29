@@ -1,0 +1,218 @@
+{
+  "period": "2025-07",
+  "year": 2025,
+  "month": 7,
+  "period_start": "2025-07-01",
+  "period_end": "2025-07-31",
+  "starting_balance_cents": 614779,
+  "income_cents": 4284564,
+  "expenses_cents": -4401743,
+  "ending_balance_cents": 497600,
+  "transactions": [
+    {
+      "date": "2025-07-01",
+      "description": "TICKETLINE SUPPORT",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -9197
+    },
+    {
+      "date": "2025-07-01",
+      "description": "MAILROOM PRO",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -4268
+    },
+    {
+      "date": "2025-07-02",
+      "description": "Office Lease - Suite 210",
+      "channel": "",
+      "direction": "Withdrawal",
+      "amount_cents": -304000
+    },
+    {
+      "date": "2025-07-03",
+      "description": "MERIDIAN HEALTH PAYROLL",
+      "channel": "External",
+      "direction": "Deposit",
+      "amount_cents": 935755
+    },
+    {
+      "date": "2025-07-03",
+      "description": "MAILROOM PRO",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -7415
+    },
+    {
+      "date": "2025-07-03",
+      "description": "DATAPIPE SAAS",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -3628
+    },
+    {
+      "date": "2025-07-05",
+      "description": "ACME ANALYTICS INV 68658",
+      "channel": "External",
+      "direction": "Deposit",
+      "amount_cents": 597556
+    },
+    {
+      "date": "2025-07-06",
+      "description": "Insurance Premium - Commercial",
+      "channel": "",
+      "direction": "Withdrawal",
+      "amount_cents": -32900
+    },
+    {
+      "date": "2025-07-07",
+      "description": "SEATGRID ANALYTICS",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -21527
+    },
+    {
+      "date": "2025-07-07",
+      "description": "SEATGRID ANALYTICS",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -16585
+    },
+    {
+      "date": "2025-07-07",
+      "description": "DATAPIPE SAAS",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -12321
+    },
+    {
+      "date": "2025-07-08",
+      "description": "DEVTOOLS MONTHLY",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -8016
+    },
+    {
+      "date": "2025-07-08",
+      "description": "CLOUDHOST.IO",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -6289
+    },
+    {
+      "date": "2025-07-09",
+      "description": "OFFICE SUPPLY CO",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -6297
+    },
+    {
+      "date": "2025-07-10",
+      "description": "Contractor Payout M. Delacroix",
+      "channel": "",
+      "direction": "Withdrawal",
+      "amount_cents": -243000
+    },
+    {
+      "date": "2025-07-13",
+      "description": "Harbor Point LLC 25941 Payment",
+      "channel": "External",
+      "direction": "Deposit",
+      "amount_cents": 543325
+    },
+    {
+      "date": "2025-07-13",
+      "description": "DATAPIPE SAAS",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -18366
+    },
+    {
+      "date": "2025-07-13",
+      "description": "PRINTWORKS 118",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -7756
+    },
+    {
+      "date": "2025-07-14",
+      "description": "DEVTOOLS MONTHLY",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -5452
+    },
+    {
+      "date": "2025-07-15",
+      "description": "PRINTWORKS 118",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -9416
+    },
+    {
+      "date": "2025-07-21",
+      "description": "MERIDIAN HEALTH PAYROLL",
+      "channel": "External",
+      "direction": "Deposit",
+      "amount_cents": 935755
+    },
+    {
+      "date": "2025-07-21",
+      "description": "TICKETLINE SUPPORT",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -8899
+    },
+    {
+      "date": "2025-07-22",
+      "description": "Contractor Payout J. Vance",
+      "channel": "",
+      "direction": "Withdrawal",
+      "amount_cents": -281500
+    },
+    {
+      "date": "2025-07-22",
+      "description": "OFFICE SUPPLY CO",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -9130
+    },
+    {
+      "date": "2025-07-23",
+      "description": "OFFICE SUPPLY CO",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -15940
+    },
+    {
+      "date": "2025-07-29",
+      "description": "ACME ANALYTICS INV 78578",
+      "channel": "External",
+      "direction": "Deposit",
+      "amount_cents": 754068
+    },
+    {
+      "date": "2025-07-29",
+      "description": "BRIGHTLEAF CONSULTING ACH",
+      "channel": "External",
+      "direction": "Deposit",
+      "amount_cents": 518105
+    },
+    {
+      "date": "2025-07-29",
+      "description": "DATAPIPE SAAS",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -7460
+    },
+    {
+      "date": "2025-07-29",
+      "description": "Transfer to Operating Reserve",
+      "channel": "",
+      "direction": "Withdrawal",
+      "amount_cents": -3362381
+    }
+  ],
+  "pages": 2,
+  "pdf": "2025-07.pdf"
+}

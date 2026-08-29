@@ -1,0 +1,190 @@
+{
+  "period": "2025-11",
+  "year": 2025,
+  "month": 11,
+  "period_start": "2025-11-01",
+  "period_end": "2025-11-30",
+  "starting_balance_cents": 558437,
+  "income_cents": 4511369,
+  "expenses_cents": -4841740,
+  "ending_balance_cents": 228066,
+  "transactions": [
+    {
+      "date": "2025-11-01",
+      "description": "PAPERTRAIL.APP",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -2771
+    },
+    {
+      "date": "2025-11-02",
+      "description": "Office Lease - Suite 210",
+      "channel": "",
+      "direction": "Withdrawal",
+      "amount_cents": -304000
+    },
+    {
+      "date": "2025-11-02",
+      "description": "PRINTWORKS 118",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -12485
+    },
+    {
+      "date": "2025-11-03",
+      "description": "MERIDIAN HEALTH PAYROLL",
+      "channel": "External",
+      "direction": "Deposit",
+      "amount_cents": 988367
+    },
+    {
+      "date": "2025-11-03",
+      "description": "PRINTWORKS 118",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -14418
+    },
+    {
+      "date": "2025-11-03",
+      "description": "PRINTWORKS 118",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -13001
+    },
+    {
+      "date": "2025-11-03",
+      "description": "DATAPIPE SAAS",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -3628
+    },
+    {
+      "date": "2025-11-05",
+      "description": "Harbor Point LLC 76262 Payment",
+      "channel": "External",
+      "direction": "Deposit",
+      "amount_cents": 810555
+    },
+    {
+      "date": "2025-11-06",
+      "description": "Insurance Premium - Commercial",
+      "channel": "",
+      "direction": "Withdrawal",
+      "amount_cents": -32900
+    },
+    {
+      "date": "2025-11-07",
+      "description": "SEATGRID ANALYTICS",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -21527
+    },
+    {
+      "date": "2025-11-08",
+      "description": "Contractor Payout M. Delacroix",
+      "channel": "",
+      "direction": "Withdrawal",
+      "amount_cents": -141000
+    },
+    {
+      "date": "2025-11-08",
+      "description": "CLOUDHOST.IO",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -6289
+    },
+    {
+      "date": "2025-11-08",
+      "description": "PARKING GARAGE B",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -5008
+    },
+    {
+      "date": "2025-11-12",
+      "description": "PARKING GARAGE B",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -1859
+    },
+    {
+      "date": "2025-11-14",
+      "description": "DEVTOOLS MONTHLY",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -5452
+    },
+    {
+      "date": "2025-11-15",
+      "description": "Contractor Payout J. Vance",
+      "channel": "",
+      "direction": "Withdrawal",
+      "amount_cents": -163500
+    },
+    {
+      "date": "2025-11-16",
+      "description": "TICKETLINE SUPPORT",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -7031
+    },
+    {
+      "date": "2025-11-19",
+      "description": "STELLAR SYSTEMS AP RUN 76108",
+      "channel": "External",
+      "direction": "Deposit",
+      "amount_cents": 253782
+    },
+    {
+      "date": "2025-11-19",
+      "description": "NORTHWIND LOGISTICS ACH CREDIT",
+      "channel": "External",
+      "direction": "Deposit",
+      "amount_cents": 1052729
+    },
+    {
+      "date": "2025-11-21",
+      "description": "MERIDIAN HEALTH PAYROLL",
+      "channel": "External",
+      "direction": "Deposit",
+      "amount_cents": 988367
+    },
+    {
+      "date": "2025-11-21",
+      "description": "Cedar Grove Media INV 77237",
+      "channel": "External",
+      "direction": "Deposit",
+      "amount_cents": 417569
+    },
+    {
+      "date": "2025-11-21",
+      "description": "CLOUDHOST.IO",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -21414
+    },
+    {
+      "date": "2025-11-24",
+      "description": "DATAPIPE SAAS",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -18881
+    },
+    {
+      "date": "2025-11-27",
+      "description": "SEATGRID ANALYTICS",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -19691
+    },
+    {
+      "date": "2025-11-28",
+      "description": "Transfer to Operating Reserve",
+      "channel": "",
+      "direction": "Withdrawal",
+      "amount_cents": -4046885
+    }
+  ],
+  "pages": 2,
+  "pdf": "2025-11.pdf"
+}

@@ -1,0 +1,176 @@
+{
+  "period": "2025-02",
+  "year": 2025,
+  "month": 2,
+  "period_start": "2025-02-01",
+  "period_end": "2025-02-28",
+  "starting_balance_cents": 686800,
+  "income_cents": 3345950,
+  "expenses_cents": -3623108,
+  "ending_balance_cents": 409642,
+  "transactions": [
+    {
+      "date": "2025-02-02",
+      "description": "Office Lease - Suite 210",
+      "channel": "",
+      "direction": "Withdrawal",
+      "amount_cents": -304000
+    },
+    {
+      "date": "2025-02-03",
+      "description": "MERIDIAN HEALTH PAYROLL",
+      "channel": "External",
+      "direction": "Deposit",
+      "amount_cents": 687353
+    },
+    {
+      "date": "2025-02-03",
+      "description": "STELLAR SYSTEMS AP RUN 69795",
+      "channel": "External",
+      "direction": "Deposit",
+      "amount_cents": 117041
+    },
+    {
+      "date": "2025-02-03",
+      "description": "DATAPIPE SAAS",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -3628
+    },
+    {
+      "date": "2025-02-04",
+      "description": "COFFEE BAR 7TH ST",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -2422
+    },
+    {
+      "date": "2025-02-05",
+      "description": "PAPERTRAIL.APP",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -3924
+    },
+    {
+      "date": "2025-02-06",
+      "description": "Insurance Premium - Commercial",
+      "channel": "",
+      "direction": "Withdrawal",
+      "amount_cents": -32900
+    },
+    {
+      "date": "2025-02-07",
+      "description": "CLOUDHOST.IO",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -29173
+    },
+    {
+      "date": "2025-02-07",
+      "description": "SEATGRID ANALYTICS",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -21527
+    },
+    {
+      "date": "2025-02-08",
+      "description": "CLOUDHOST.IO",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -6289
+    },
+    {
+      "date": "2025-02-10",
+      "description": "Contractor Payout J. Vance",
+      "channel": "",
+      "direction": "Withdrawal",
+      "amount_cents": -258000
+    },
+    {
+      "date": "2025-02-12",
+      "description": "DEVTOOLS MONTHLY",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -3276
+    },
+    {
+      "date": "2025-02-12",
+      "description": "PARKING GARAGE B",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -1184
+    },
+    {
+      "date": "2025-02-14",
+      "description": "DEVTOOLS MONTHLY",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -5452
+    },
+    {
+      "date": "2025-02-16",
+      "description": "BRIGHTLEAF CONSULTING ACH",
+      "channel": "External",
+      "direction": "Deposit",
+      "amount_cents": 754873
+    },
+    {
+      "date": "2025-02-19",
+      "description": "PARKING GARAGE B",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -4650
+    },
+    {
+      "date": "2025-02-21",
+      "description": "MERIDIAN HEALTH PAYROLL",
+      "channel": "External",
+      "direction": "Deposit",
+      "amount_cents": 687353
+    },
+    {
+      "date": "2025-02-23",
+      "description": "BRIGHTLEAF CONSULTING ACH",
+      "channel": "External",
+      "direction": "Deposit",
+      "amount_cents": 365191
+    },
+    {
+      "date": "2025-02-23",
+      "description": "Contractor Payout M. Delacroix",
+      "channel": "",
+      "direction": "Withdrawal",
+      "amount_cents": -153000
+    },
+    {
+      "date": "2025-02-23",
+      "description": "TICKETLINE SUPPORT",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -7972
+    },
+    {
+      "date": "2025-02-23",
+      "description": "PAPERTRAIL.APP",
+      "channel": "POS",
+      "direction": "Withdrawal",
+      "amount_cents": -2480
+    },
+    {
+      "date": "2025-02-26",
+      "description": "STELLAR SYSTEMS AP RUN 85107",
+      "channel": "External",
+      "direction": "Deposit",
+      "amount_cents": 734139
+    },
+    {
+      "date": "2025-02-26",
+      "description": "Transfer to Operating Reserve",
+      "channel": "",
+      "direction": "Withdrawal",
+      "amount_cents": -2783231
+    }
+  ],
+  "pages": 2,
+  "pdf": "2025-02.pdf"
+}

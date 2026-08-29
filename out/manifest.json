@@ -1,0 +1,137 @@
+{
+  "seed": 7,
+  "statements": [
+    {
+      "period": "2025-01",
+      "pdf": "2025-01.pdf",
+      "truth": "2025-01.truth.json",
+      "pages": 2,
+      "starting_balance": 4820.15,
+      "income": 38902.81,
+      "expenses": 36854.96,
+      "ending_balance": 6868.0,
+      "transactions": 30
+    },
+    {
+      "period": "2025-02",
+      "pdf": "2025-02.pdf",
+      "truth": "2025-02.truth.json",
+      "pages": 2,
+      "starting_balance": 6868.0,
+      "income": 33459.5,
+      "expenses": 36231.08,
+      "ending_balance": 4096.42,
+      "transactions": 23
+    },
+    {
+      "period": "2025-03",
+      "pdf": "2025-03.pdf",
+      "truth": "2025-03.truth.json",
+      "pages": 2,
+      "starting_balance": 4096.42,
+      "income": 38198.8,
+      "expenses": 34359.72,
+      "ending_balance": 7935.5,
+      "transactions": 31
+    },
+    {
+      "period": "2025-04",
+      "pdf": "2025-04.pdf",
+      "truth": "2025-04.truth.json",
+      "pages": 3,
+      "starting_balance": 7935.5,
+      "income": 31474.62,
+      "expenses": 37065.62,
+      "ending_balance": 2344.5,
+      "transactions": 33
+    },
+    {
+      "period": "2025-05",
+      "pdf": "2025-05.pdf",
+      "truth": "2025-05.truth.json",
+      "pages": 2,
+      "starting_balance": 2344.5,
+      "income": 32142.39,
+      "expenses": 30773.96,
+      "ending_balance": 3712.93,
+      "transactions": 29
+    },
+    {
+      "period": "2025-06",
+      "pdf": "2025-06.pdf",
+      "truth": "2025-06.truth.json",
+      "pages": 2,
+      "starting_balance": 3712.93,
+      "income": 35281.35,
+      "expenses": 32846.49,
+      "ending_balance": 6147.79,
+      "transactions": 26
+    },
+    {
+      "period": "2025-07",
+      "pdf": "2025-07.pdf",
+      "truth": "2025-07.truth.json",
+      "pages": 2,
+      "starting_balance": 6147.79,
+      "income": 42845.64,
+      "expenses": 44017.43,
+      "ending_balance": 4976.0,
+      "transactions": 29
+    },
+    {
+      "period": "2025-08",
+      "pdf": "2025-08.pdf",
+      "truth": "2025-08.truth.json",
+      "pages": 2,
+      "starting_balance": 4976.0,
+      "income": 40742.91,
+      "expenses": 38419.62,
+      "ending_balance": 7299.29,
+      "transactions": 24
+    },
+    {
+      "period": "2025-09",
+      "pdf": "2025-09.pdf",
+      "truth": "2025-09.truth.json",
+      "pages": 2,
+      "starting_balance": 7299.29,
+      "income": 49433.66,
+      "expenses": 48674.65,
+      "ending_balance": 8058.3,
+      "transactions": 28
+    },
+    {
+      "period": "2025-10",
+      "pdf": "2025-10.pdf",
+      "truth": "2025-10.truth.json",
+      "pages": 2,
+      "starting_balance": 8058.3,
+      "income": 39033.28,
+      "expenses": 41507.21,
+      "ending_balance": 5584.37,
+      "transactions": 27
+    },
+    {
+      "period": "2025-11",
+      "pdf": "2025-11.pdf",
+      "truth": "2025-11.truth.json",
+      "pages": 2,
+      "starting_balance": 5584.37,
+      "income": 45113.69,
+      "expenses": 48417.4,
+      "ending_balance": 2280.66,
+      "transactions": 25
+    },
+    {
+      "period": "2025-12",
+      "pdf": "2025-12.pdf",
+      "truth": "2025-12.truth.json",
+      "pages": 2,
+      "starting_balance": 2280.66,
+      "income": 34923.81,
+      "expenses": 30392.19,
+      "ending_balance": 6812.28,
+      "transactions": 26
+    }
+  ]
+}
